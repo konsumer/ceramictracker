@@ -1,6 +1,6 @@
 This is a simple music-tracker.
 
-It needs a lot of work, but this gets the basic idea down. YOu can play wiht it on the web, [here](http://konsumer.js.org/ceramictracker/).
+It needs a lot of work, but this gets the basic idea down. You can play wiht it on the web, [here](http://konsumer.js.org/ceramictracker/).
 
 https://github.com/user-attachments/assets/71a9cd0b-d037-4060-b10e-b2fa20b4aca0
 
