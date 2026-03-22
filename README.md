@@ -20,50 +20,52 @@ numeric: hexadecimal (0-f)
 ```
 
 
-The numeric fields are this, from [ceramic-sfxr](https://github.com/konsumer/ceramic-sfxr):
+The numeric fields are this, from [ceramic-sfxr](https://github.com/konsumer/ceramic-sfxr). Each of these is `1.0/0xff`.
 
 ```ts
-env_attack    = 0.0;
-env_sustain   = 0.3;
-env_punch     = 0.0;
-env_decay     = 0.4;
+env_attack
+env_sustain
+env_punch
+env_decay
 
 // Frequency
-freq_limit    = 0.0;
-freq_ramp     = 0.0;
-freq_dramp    = 0.0;
+freq_limit
+freq_ramp
+freq_dramp
 
 // Vibrato
-vib_strength  = 0.0;
-vib_speed     = 0.0;
+vib_strength
+vib_speed
 
 // Arpeggio
-arpeggiator_mod       = 0.0;
-arpeggiator_speed     = 0.0;
+arpeggiator_mod
+arpeggiator_speed
 
 // Square duty
-duty          = 0.0;
-duty_ramp     = 0.0;
+duty
+duty_ramp
 
 // Repeat
-repeat_speed  = 0.0;
+repeat_speed
 
 // Flanger
-pha_offset    = 0.0;
-pha_ramp      = 0.0;
+pha_offset
+pha_ramp
 
 // Low-pass filter
-lpf_freq      = 1.0;
-lpf_ramp      = 0.0;
-lpf_resonance = 0.0;
+lpf_freq
+lpf_ramp
+lpf_resonance
 
 // High-pass filter
-hpf_freq      = 0.0;
-hpf_ramp      = 0.0;
+hpf_freq
+hpf_ramp
 
 // Output
-sound_vol       = 0.25;
+sound_vol
 ```
+
+The order will prbably change, so I can organize them better, and I also don't really like having every value on the screen at once.
 
 
 
