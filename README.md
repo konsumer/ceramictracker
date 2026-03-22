@@ -19,6 +19,7 @@ wave-type: 1-4
 numeric: hexadecimal (0-f)
 
 BACKSPACE is "delete" (set note/value to 0)
+SPACE is play/pause
 ```
 
 
