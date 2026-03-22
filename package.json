@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "start": "ceramic clay run web --setup --assets"
+  }
+}
